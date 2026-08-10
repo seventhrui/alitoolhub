@@ -9,8 +9,8 @@ import TableStore from 'tablestore';
 const config = {
   accessKeyId: 'YOUR_ACCESS_KEY_ID',
   secretAccessKey: 'YOUR_ACCESS_KEY_SECRET',
-  endpoint: 'https://signexus.cn-wulanchabu.ots.aliyuncs.com',
-  instancename: 'signexus',
+  endpoint: 'endpoint',
+  instancename: 'instancename',
 };
 // ================================
 
